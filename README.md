@@ -1,11 +1,11 @@
-[![make.fun](https://www.make.fun/badge/competition/best-gardening-game-20261201-2200)](https://www.make.fun/competitions/best-gardening-game-20261201-2200)
-[![make.fun](https://www.make.fun/badge/entry/best-gardening-game-20261201-2200)](https://www.make.fun/competitions/best-gardening-game-20261201-2200)
-[![make.fun](https://www.make.fun/badge/built-with/muse-spark-1.3)](https://www.make.fun/competitions/best-gardening-game-20261201-2200)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/lluo38403-cyber/best-gardening-game-20261201/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/lluo38403-cyber/best-gardening-game-20261201/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 # Verdant Acres · 翠绿田园
 
 A 2D canvas gardening management game, built for the
-[make.fun best-gardening-game competition](https://www.make.fun/competitions/best-gardening-game-20261201-2200)
+[make.fun best-gardening-game competition](https://make.fun/bounty/best-gardening-game-20261201-2200)
 ($100, first blind-review round closes 2026-12-02 12:00 CST).
 
 Plant seeds on 24 garden beds, water them, fertilize, chase off bugs, harvest
